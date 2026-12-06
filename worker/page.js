@@ -3,8 +3,8 @@ export const HTML = `<!DOCTYPE html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WorkBuddy.ai 简介 — 你的 AI 工作伙伴</title>
-<meta name="description" content="WorkBuddy.ai 是一个能真正动手做事的 AI 工作伙伴：写文档、做表格、分析数据、写代码、做网站，一句话交付结果。">
+<title>AI Wings — 会动手的 AI 工作伙伴</title>
+<meta name="description" content="AI Wings 汇聚 WorkBuddy.ai 的能力：写文档、做表格、分析数据、写代码、做网站，一句话交付结果。">
 <style>
   :root{
     --bg:#f7f8fa; --card:#ffffff; --ink:#101828; --ink-2:#475467; --ink-3:#98a2b3;
@@ -96,9 +96,9 @@ export const HTML = `<!DOCTYPE html>
 <div class="wrap">
 
   <header>
-    <div class="logo">W</div>
-    <div class="tag">AI 工作伙伴 · 桌面端 + 云端</div>
-    <h1>WorkBuddy.ai：会动手的 AI 同事</h1>
+    <div class="logo">AW</div>
+    <div class="tag">AI Wings · 基于 WorkBuddy.ai</div>
+    <h1>AI Wings：会动手的 AI 同事</h1>
     <p class="sub">
       不只是聊天。给它一个任务，它会自己读文件、查资料、算数据、写代码、搭网站——
       最后把可以交付的结果放到你面前。
@@ -205,7 +205,7 @@ export const HTML = `<!DOCTYPE html>
     <p style="margin:0 0 10px">
       <a class="btn btn-primary" href="https://workbuddy.ai/invite?code=3CR3W2EX" target="_blank" rel="noopener">用邀请码 3CR3W2EX 开始 →</a>
     </p>
-    <p style="margin:0">本页面由 Cloudflare Workers 托管 · 仓库 bulang86/my-cloud-vps001</p>
+    <p style="margin:0">AI Wings · 由 Cloudflare Workers 托管 · 数据存储 Workers KV</p>
   </div>
 
 </div>
