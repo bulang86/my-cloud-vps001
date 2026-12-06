@@ -1,0 +1,14 @@
+{
+  "name": "my-cloud-vps001",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WorkBuddy.ai 简介页 - Cloudflare Workers 静态托管",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

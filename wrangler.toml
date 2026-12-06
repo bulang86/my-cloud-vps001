@@ -1,0 +1,7 @@
+name = "my-cloud-vps001"
+main = "worker/index.js"
+compatibility_date = "2025-01-01"
+
+# 纯静态渲染 + 一个 /api/health 接口，无需绑定任何资源
+# 部署：npm install && npx wrangler deploy
+# 需要环境变量 CLOUDFLARE_API_TOKEN（GitHub Actions 中由 Secrets 注入）
